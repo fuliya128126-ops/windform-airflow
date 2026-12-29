@@ -1,0 +1,2 @@
+﻿shot,帧首,帧尾_含,帧数,每秒帧数,时长秒,分辨率,内容,相机,场景工程,渲染序列,剪辑工程,声音,小样,成片
+SH010,1,240,240,24,10.000,1920x1080,吹风机风嘴磁吸安装，开机吹动暗红缎带，气流掠水，时间悬停，回转至整机,单台动画相机，一镜到底,01_project/SH010.blend,04_render/SH010/0001.png – 0240.png,05_edit/Edit.blend,06_audio/Mix.wav,08_preview/SH010_preview.mp4,07_output/Windform.mp4
