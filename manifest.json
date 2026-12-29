@@ -1,0 +1,1816 @@
+{
+  "title": "风的形状",
+  "project": "Windform",
+  "version": "V5",
+  "blender": "4.5.17 LTS",
+  "shot_count": 1,
+  "shot": "SH010",
+  "frame_start": 1,
+  "frame_end": 240,
+  "frame_count": 240,
+  "frame_rate": 24,
+  "duration_seconds": 10,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "scene": "01_project/SH010.blend",
+  "camera": "1 animated camera",
+  "rig": "Mechanical object hierarchy and keyframes. No character armature.",
+  "render": {
+    "engine": "Cycles",
+    "samples": 12,
+    "view_transform": "AgX",
+    "look": "AgX - Medium High Contrast",
+    "exposure": "animated",
+    "format": "16-bit RGB PNG",
+    "relative_path": "//../04_render/SH010/"
+  },
+  "dependencies": {
+    "path_type": "relative",
+    "required_addons": [],
+    "external_libraries": [],
+    "fonts": [],
+    "image_textures": [],
+    "caches": [
+      "03_cache/Burst_01.pc2",
+      "03_cache/Burst_02.pc2",
+      "03_cache/Burst_03.pc2",
+      "03_cache/Burst_04.pc2",
+      "03_cache/Burst_05.pc2",
+      "03_cache/Burst_06.pc2",
+      "03_cache/Ribbon.pc2",
+      "03_cache/SprayFine.pc2",
+      "03_cache/Surface_01.pc2",
+      "03_cache/Surface_02.pc2",
+      "03_cache/Surface_03.pc2",
+      "03_cache/Surface_04.pc2",
+      "03_cache/Surface_05.pc2",
+      "03_cache/Surface_06.pc2"
+    ],
+    "cloth": "03_cache/SilkLab.blend",
+    "rebuild": "03_cache/说明.md"
+  },
+  "post": {
+    "source": "05_edit/Edit.blend",
+    "editor": "Blender VSE",
+    "external_editor": null,
+    "encode": "FFmpeg / H.264 BT.709 AAC",
+    "master": "07_output/Windform.mp4",
+    "preview": "08_preview/SH010_preview.mp4",
+    "mix": "06_audio/Mix.wav",
+    "sample_rate_hz": 48000,
+    "bits": 24,
+    "channels": 2,
+    "stems": 7,
+    "speech": false
+  },
+  "rights": {
+    "documents": [
+      "02_assets/rights/01_创作及权属链说明.md",
+      "02_assets/rights/02_第三方素材BOM.csv",
+      "02_assets/rights/03_文件与授权附件-待签.md",
+      "02_assets/rights/04_来源与许可依据.md"
+    ],
+    "creator": "订单制作提交方 / fuliya128126-ops",
+    "ai_assisted": true,
+    "score": "OpenAI Sound 文字生成器乐，经后期处理",
+    "scope": "本单交付、验收与复核，其他用途依双方有效约定及适用的服务条款",
+    "signed": false,
+    "contract": "文件与授权附件待签"
+  },
+  "verification": "08_preview/checks.txt",
+  "hash_scope": "除本文件外的所有交付文件",
+  "file_count_excluding_manifest": 288,
+  "bytes_excluding_manifest": 2552219018,
+  "files": [
+    {
+      "path": "01_project/SH010.blend",
+      "bytes": 32996471,
+      "sha256": "2012a984e92dac9d6bb9d696bcd61a5ffacca6a1a7dd39633d636a444ef9fc63",
+      "role": "主工程"
+    },
+    {
+      "path": "02_assets/rights/01_创作及权属链说明.md",
+      "bytes": 2134,
+      "sha256": "6615bd7e7bb446010a4232b979c0be8764c49adaab9626c74f88bab91a842c1e",
+      "role": "权利与来源资料"
+    },
+    {
+      "path": "02_assets/rights/02_第三方素材BOM.csv",
+      "bytes": 1021,
+      "sha256": "96ffd398224cc68554ca3939ca6678d013cac195ce988dc4c571c75a68918589",
+      "role": "权利与来源资料"
+    },
+    {
+      "path": "02_assets/rights/03_文件与授权附件-待签.md",
+      "bytes": 2265,
+      "sha256": "4b1f486741c843a0957a622bfdec89c7fd5fb81f19fee0681894e06aff71614d",
+      "role": "权利与来源资料"
+    },
+    {
+      "path": "02_assets/rights/04_来源与许可依据.md",
+      "bytes": 2053,
+      "sha256": "8fcedce62ae9358c4bb8d17abfaef9722fb4c2b2cdaecb7fd78f77871e401535",
+      "role": "权利与来源资料"
+    },
+    {
+      "path": "03_cache/Burst_01.pc2",
+      "bytes": 16015616,
+      "sha256": "b35245f177c3d96883d15f662e0491a082789909fb23f0a023bc5de3557f31e6",
+      "role": "动作缓存及重建"
+    },
+    {
+      "path": "03_cache/Burst_02.pc2",
+      "bytes": 16406240,
+      "sha256": "e3e37fd250b68428e47d9ba35bf6d87b4a9460470799a7ca31927c3f9904e7b2",
+      "role": "动作缓存及重建"
+    },
+    {
+      "path": "03_cache/Burst_03.pc2",
+      "bytes": 16406240,
+      "sha256": "d40abc5440685ab30ff34cae5214ccdef240a91c8463b9bef16a2a1ecc36db8d",
+      "role": "动作缓存及重建"
+    },
+    {
+      "path": "03_cache/Burst_04.pc2",
+      "bytes": 16406240,
+      "sha256": "2f6d63184ce7b522e679e50e3f886193b8ae7ede8ff447b646e37bfb9907f1cc",
+      "role": "动作缓存及重建"
+    },
+    {
+      "path": "03_cache/Burst_05.pc2",
+      "bytes": 16406240,
+      "sha256": "6a8dbdf56c302cb44e30dae0f72b4a732ce17c0e93f7a5048e398cee99bdb7fd",
+      "role": "动作缓存及重建"
+    },
+    {
+      "path": "03_cache/Burst_06.pc2",
+      "bytes": 16015616,
+      "sha256": "1d03ccac78d98c5c6025a65e8508541618de2698f65f2c175ec56418292dcd3a",
+      "role": "动作缓存及重建"
+    },
+    {
+      "path": "03_cache/Ribbon.pc2",
+      "bytes": 1350752,
+      "sha256": "94842fb75df5c71ee7ecf3728ea6178e93a1a1753ff8e3b58c758e95ee916b48",
+      "role": "动作缓存及重建"
+    },
+    {
+      "path": "03_cache/SilkLab.blend",
+      "bytes": 4544901,
+      "sha256": "ccd1848edfc6316a5913ef46cee6e2333f1032029b5855ff89a73793ea423172",
+      "role": "动作缓存及重建"
+    },
+    {
+      "path": "03_cache/SprayFine.pc2",
+      "bytes": 51667232,
+      "sha256": "f225cddf8e127405818b30d423cab296f452ad5a41ba5cf428465491e386d579",
+      "role": "动作缓存及重建"
+    },
+    {
+      "path": "03_cache/Surface_01.pc2",
+      "bytes": 48932384,
+      "sha256": "36a73c78fca0a183b28f4837cd52700e63cfed2dfef880ca72fa0ffeefe7adc8",
+      "role": "动作缓存及重建"
+    },
+    {
+      "path": "03_cache/Surface_02.pc2",
+      "bytes": 50125856,
+      "sha256": "8a37605c79c18db745746d84cb26f45663b15d0da85867a67ec8b95b70cfd1d3",
+      "role": "动作缓存及重建"
+    },
+    {
+      "path": "03_cache/Surface_03.pc2",
+      "bytes": 50125856,
+      "sha256": "138203a43c95aa79a8a5104f404232cfc0b0e12d2c8b3048a0299e3a564cc1e9",
+      "role": "动作缓存及重建"
+    },
+    {
+      "path": "03_cache/Surface_04.pc2",
+      "bytes": 50125856,
+      "sha256": "6440e17baf13f3bc522c4b91b7b93cbb957ffbae441d7f6f75e51a4b75263351",
+      "role": "动作缓存及重建"
+    },
+    {
+      "path": "03_cache/Surface_05.pc2",
+      "bytes": 50125856,
+      "sha256": "07dcd33d59554d97d964895911a619d7db68fa4a6a2146424c2a454eab55bb3b",
+      "role": "动作缓存及重建"
+    },
+    {
+      "path": "03_cache/Surface_06.pc2",
+      "bytes": 48932384,
+      "sha256": "d0b7f0a462821c82f6549f73850179376f23c90dab86a64c988bf408ce9e4c39",
+      "role": "动作缓存及重建"
+    },
+    {
+      "path": "03_cache/rebuild.py",
+      "bytes": 3681,
+      "sha256": "43a4b1e2bafa6032a994177b7aeddf9ac485d5cef9d2a058453eb5ecb6a67240",
+      "role": "动作缓存及重建"
+    },
+    {
+      "path": "03_cache/rebuild/burst.py",
+      "bytes": 5549,
+      "sha256": "6b8139c03022275df8330ef84e720066c51cb6bb97d1ef4ed5c5ec96e11e81ad",
+      "role": "动作缓存及重建"
+    },
+    {
+      "path": "03_cache/rebuild/flight.py",
+      "bytes": 1909,
+      "sha256": "5f814134b3d4a0d9b3be5d2cc916a3375c5141922659944881e15c374e14f727",
+      "role": "动作缓存及重建"
+    },
+    {
+      "path": "03_cache/rebuild/ribbon.py",
+      "bytes": 2536,
+      "sha256": "ae157233c78ecbe3af2977ef9a615e26b8d0a987e6f6a3c2213a9a06861d51bd",
+      "role": "动作缓存及重建"
+    },
+    {
+      "path": "03_cache/rebuild/spray.py",
+      "bytes": 6469,
+      "sha256": "f49764a69fb1ad2f7511ecef049b399c2007d8acd31137bedab6e82f0ccbca0e",
+      "role": "动作缓存及重建"
+    },
+    {
+      "path": "03_cache/rebuild/surface.py",
+      "bytes": 2848,
+      "sha256": "f80002c2419f636b851ed45fdaed5f958e1495bc9a4116512934be85b22ef05f",
+      "role": "动作缓存及重建"
+    },
+    {
+      "path": "03_cache/说明.md",
+      "bytes": 4461,
+      "sha256": "51c989559d5ec96d27e28261e271bbf254f98f07df525980de077f6ce6774157",
+      "role": "动作缓存及重建"
+    },
+    {
+      "path": "04_render/SH010/0001.png",
+      "bytes": 8516334,
+      "sha256": "8f90682a116add495f4ff8f8f3d51ebc67d2f679a40a2d04539c2f27ed8c4ccf",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0002.png",
+      "bytes": 8532530,
+      "sha256": "f9d60225a2f9f3df63a1ba2a95aabeb90d9c5a8ea4b37d8bfc4f423cde571985",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0003.png",
+      "bytes": 8580499,
+      "sha256": "019700edf4e1f01bd409a43df4a1863fb57590e57da1e92a8d41eaea243cbabf",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0004.png",
+      "bytes": 8659268,
+      "sha256": "91244284badc8d01089a6a63ed90a925c9c54803bef99d59ae82c579d61d9bbe",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0005.png",
+      "bytes": 8745409,
+      "sha256": "e7f72fe00ce1b10322914279803077fd7b00b845d205f1b4bdfb1a0aa8ace9e0",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0006.png",
+      "bytes": 8827441,
+      "sha256": "fc5716b3f7539482e69ed799ab6a28ad54e5f59c15f9d8c437d7afe2c8e2d581",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0007.png",
+      "bytes": 8911873,
+      "sha256": "35eff3f2371d28e69cfd874a4ae1ab8278184b2ab30d1f0fdfb3239beea7a9c4",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0008.png",
+      "bytes": 8971717,
+      "sha256": "4985f3d9b4072683e17d802cbdf82ebfe2933152d07f3849b10acaf258bf330f",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0009.png",
+      "bytes": 8984332,
+      "sha256": "d74e47663312815352b58d3855c2445dfeca093887fcbebd5bbbfe283fdcbcf0",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0010.png",
+      "bytes": 8975720,
+      "sha256": "3f57cd5dbc4d51fd72e0229f88f1bfbde49cfa12f39401c78161cff4429cea3e",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0011.png",
+      "bytes": 8948004,
+      "sha256": "1096eedfb19288fb1126b060baa03200a926ed50f11b036e360d60bafe2ceaec",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0012.png",
+      "bytes": 8915404,
+      "sha256": "3d139be5a6de24b742c014225374aead43e6ce683c737f21d829aa6a90db2a93",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0013.png",
+      "bytes": 8864377,
+      "sha256": "578d0638345a85c82760374ed5075f6dc81fcfe131b481d83718e4a2666f060f",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0014.png",
+      "bytes": 8783377,
+      "sha256": "56cff34b2bfdc8b85c7addcda937581a3be0340b973438b88f9b0664d42ed0e2",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0015.png",
+      "bytes": 8673142,
+      "sha256": "fba09169436ee632e357a20482b803673f79ea1a42bab4ac3d0a87f9e4eaea7c",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0016.png",
+      "bytes": 8555229,
+      "sha256": "04775f87fb71e438dc57f228fbce96c4d54a55b2589c0bfecbd0280a7e88b372",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0017.png",
+      "bytes": 8424293,
+      "sha256": "e560a0fef12f5fc1ec3943d4826761885f0bd72b347da936f29f60d39d079b06",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0018.png",
+      "bytes": 8283923,
+      "sha256": "0f24aa91a64c46e0a0b2c62f1bbcfd070d161fd2f15b407d7081f8444e89c809",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0019.png",
+      "bytes": 8129318,
+      "sha256": "c656c686187cad6005a26c377db8d9c66646664f855bf1626e84bf867c46a26f",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0020.png",
+      "bytes": 8025179,
+      "sha256": "824037ba47d645f1be0f926c2d6e73f3a36513ec86fe56369c97f3600bc93528",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0021.png",
+      "bytes": 7993542,
+      "sha256": "be5f5ffe6f0d05911817ca23af4c20c592fc78e8a48e0a2810250f5c4e33d86a",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0022.png",
+      "bytes": 8002490,
+      "sha256": "e25d15d49a2cedfcb099b69df8048ed848cc20219950873703fbbe35c61af3f5",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0023.png",
+      "bytes": 8037693,
+      "sha256": "96ae07872f1a17086f4115173ec92c5d8d906b6b812e9b255b5d7dfb6f8dde70",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0024.png",
+      "bytes": 8074145,
+      "sha256": "c353037ea51acdacac38cbd42c08b0fdd168ca0c7e5fadda19c13e0191478629",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0025.png",
+      "bytes": 8097312,
+      "sha256": "10f9b226b6b0488c41ed8345f7978f8a1091fbafd7657a0bf3b0b6ea7f79cf64",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0026.png",
+      "bytes": 8121175,
+      "sha256": "32dac6a79e6735b84974bc5891c602c0dfbc2b4182721a17564457d1ccac413b",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0027.png",
+      "bytes": 8138287,
+      "sha256": "54ee9fe9a76fd0943d56c33746edf8e75f840dfa5e5a2f0d1d8e798a7c4127ea",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0028.png",
+      "bytes": 8163091,
+      "sha256": "e85203dc49cd8aa2a63c0944fa2bbf7b43c33c053ece9f873309edde8fd57bd6",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0029.png",
+      "bytes": 8180026,
+      "sha256": "912a5438b682e5e8f44b7ab6a97dcac026f55b3d8c661b90c3bbce26c7c24617",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0030.png",
+      "bytes": 8204151,
+      "sha256": "1a039b6e08cd8d463c620eead99d8330f22ba803c971cca9968dcc75086585cd",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0031.png",
+      "bytes": 8234402,
+      "sha256": "3810c60e5293f2bf29ae56ebfb54147d6fca099d354b469650f26a4783136aac",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0032.png",
+      "bytes": 8259674,
+      "sha256": "7a8ea810c28792d8b9058d588a9f7eb8f5eb20f8db4a29bcd6bb2262b0ab529c",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0033.png",
+      "bytes": 8260910,
+      "sha256": "8ea05b26826c11f26f9b64068698d36c7b3fe4367690af370ed8e72be4cf9312",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0034.png",
+      "bytes": 8253609,
+      "sha256": "c4eeb69787fe1b2a815685eb8fd69fb3a1747efce84754c2fa0d5f43ce69814c",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0035.png",
+      "bytes": 8224544,
+      "sha256": "c30b3eac3cd74a869f69ea7e0b18985b6f8c2afd23fe52fed9cc4dafdab4e9d2",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0036.png",
+      "bytes": 8195194,
+      "sha256": "cc347845dee9b258ccea075557d6ba8c1308d1762b3d4966923c7f750e9754cd",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0037.png",
+      "bytes": 8200361,
+      "sha256": "a856fa72e772a0ba0c71ce595b9ef26a7326be70a767a43233b45cad5a0546b1",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0038.png",
+      "bytes": 8235118,
+      "sha256": "7bc2eb4edfb9fa3b5c68955d5226589de227d75e94fc28daa3fa77830a42cb70",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0039.png",
+      "bytes": 8263908,
+      "sha256": "de4371cd7a8e143db2b11d718e3e1a8ffd09b02063ea571047e28ca73df8e86b",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0040.png",
+      "bytes": 8297586,
+      "sha256": "d7cedde93be7249b3250bdca6495699a63f087190661baf3efed8ef207806c2d",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0041.png",
+      "bytes": 8324681,
+      "sha256": "8aa1278d0f2d2100e87263e8c234643b652fab3c9fe7fdb6e1fdd91f1f023112",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0042.png",
+      "bytes": 8346610,
+      "sha256": "94872d8d118705596ee48c54c33cd1a7620ee756e4c41c589d4a725c067cedca",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0043.png",
+      "bytes": 8368530,
+      "sha256": "2652d6e891e860ff0f951a281956084b26a1bdd7d821933225734e6b4d5e4914",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0044.png",
+      "bytes": 8402944,
+      "sha256": "1dc2d5e51e6ceb919620c1bd10db256933803d13b473de2ef9d9584b34094ade",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0045.png",
+      "bytes": 8415470,
+      "sha256": "8751fb3aee9bdec3af9694ee5f683577bbb60456ebc8aa017c40ec859b3da5ba",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0046.png",
+      "bytes": 8408323,
+      "sha256": "771051c11b1f89d57fc6abfe7768d0a210c1aab851b77215e63140417be2853b",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0047.png",
+      "bytes": 8425585,
+      "sha256": "e9f10d83fd8a00bb8d9988742ef3418b53514f04fd78000f9fbeb2baeae0a363",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0048.png",
+      "bytes": 8448834,
+      "sha256": "a7751a3ddbe8a3ae61628aad3166528672d39137572ef24ac6b150194af25f6c",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0049.png",
+      "bytes": 8441533,
+      "sha256": "f909cdbcc363a2a702513197460788de86c39ed09c17a7af4355ef8cc83a38c2",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0050.png",
+      "bytes": 8498188,
+      "sha256": "e00e487e6bcc5f79d315df5e5fa5c50b6f906603c9be1f70f3c5069b48871cb8",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0051.png",
+      "bytes": 8528656,
+      "sha256": "18d6b42376b00dd11ccd3afa3b1e377b58f374fdd8a837970421bf2c812d1978",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0052.png",
+      "bytes": 8436324,
+      "sha256": "58d1515f2899d6b22a85cae45b08546f4897465ed34b2c24eaee4e1bd66607d8",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0053.png",
+      "bytes": 8426894,
+      "sha256": "b9620fce1185435f550a955a2ae96151178841598bd5f98ca1205e29cb5040c8",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0054.png",
+      "bytes": 8440928,
+      "sha256": "502022a3f1e1d8efab6694538919bf283eff27e038b880db600ffbb5cbaa7d0e",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0055.png",
+      "bytes": 8436552,
+      "sha256": "496b473a5ff53d8effbe4d74039cbea59faf3e6e50f3993712cfad3db1577c5d",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0056.png",
+      "bytes": 8425566,
+      "sha256": "131eed64c09efc5a2243f7913a2ac89f1775869b51f69aa7eea1ff7e0f530b5c",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0057.png",
+      "bytes": 8434084,
+      "sha256": "a593e9360344f027933c00e2e014a04ea2c518b9f4fa60165f2111e077020750",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0058.png",
+      "bytes": 8423902,
+      "sha256": "53fc095b6521577e241b857c265d4bbd3d19ccb58c1e47d2c65fa9296d2ec7a8",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0059.png",
+      "bytes": 8514178,
+      "sha256": "9e69e9dcae1dcab9cb2ed3499503be707d79eeb08fdce7960fdc4b2029cddc08",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0060.png",
+      "bytes": 8539607,
+      "sha256": "81735920d4f775b1c2ee81388cd0f994913bf12f74cb55e95dd61e8dec404d76",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0061.png",
+      "bytes": 8579305,
+      "sha256": "3aba060db5307c616869b5e522b84e5db49e0cd30e4c1c6c688d7ebc7f1f94f8",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0062.png",
+      "bytes": 8652122,
+      "sha256": "b5c8c98991dd3bd687e526eaeff1ddb3196553c8753f0b3bda0302b0359ca5dd",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0063.png",
+      "bytes": 8785609,
+      "sha256": "58c3e921d359223b2b936decbcc2afdbcdb9bb75f1d481f366baa73bec922632",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0064.png",
+      "bytes": 8816832,
+      "sha256": "c432128aae6c0d0c94676e7691b2e2580798941976281023c4f474cc20ccaa80",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0065.png",
+      "bytes": 8799598,
+      "sha256": "ba5e0cd4bf8d8d099a11e5a9e597d3360af42bbd789e7892800b63bbef205cce",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0066.png",
+      "bytes": 8698031,
+      "sha256": "1085c55b1a81fcc664486d793c18c45b40a8abe68c9bfec9d335b3ca2c543f64",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0067.png",
+      "bytes": 8664204,
+      "sha256": "14143ddeb3ea05c5e1e255d6a205861ca694d8bbba30aa7722c7b56ac75704e8",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0068.png",
+      "bytes": 8587168,
+      "sha256": "de8b62183bda0e975a371d299940ced1a8c2222ee4667afe31c4a2d58a95b63e",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0069.png",
+      "bytes": 8468124,
+      "sha256": "306405ffa2ba1e5ff10a9e94df534168ef9b4f89c9c0830de1e2c5d2f14058aa",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0070.png",
+      "bytes": 8308884,
+      "sha256": "7bb8e632f7c7bdcd4eb6a8d99af7366cd150d7eb6c2406dd39fc01d8edf4d77d",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0071.png",
+      "bytes": 8193151,
+      "sha256": "05f5746b505a307168dd0befc9b6996bc7a7f272827301746ed594195c620bce",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0072.png",
+      "bytes": 8028884,
+      "sha256": "bf8121f85647dc776ae4388736320aa0e162f610e128b0bc8ef3a00da8ad2b02",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0073.png",
+      "bytes": 7910260,
+      "sha256": "21cc96ab566710c3cbb88a632d41fc8d1d6d623fa9fc93b8d5f379648d4c0b20",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0074.png",
+      "bytes": 7767051,
+      "sha256": "7beb628591654cdf7a26912e1bcb4083b2bab51e74fcca999b90b4747600da2a",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0075.png",
+      "bytes": 7646452,
+      "sha256": "009d469a33a7fdc12dcf5a3f5c1ff285a73e2289cd74b4168ae343a379f48346",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0076.png",
+      "bytes": 7558242,
+      "sha256": "e1add4fc1752afaa539930249ca5326f85d655aca274cc74189fed7fe7488cf3",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0077.png",
+      "bytes": 7470851,
+      "sha256": "b525386d2bbe08d3dd211c5b67970459e96b18d6cc5e9a9ba97f2be4bd6b17e3",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0078.png",
+      "bytes": 7385170,
+      "sha256": "84ac40cbd997a6eb64a4056100de355cb3b99e3d12ea9c0e80f846b0ad23cbb2",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0079.png",
+      "bytes": 7420876,
+      "sha256": "638465237c1bc4d7b93319451c54e6b63dc9e6690892229b2a00f06b7786e56f",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0080.png",
+      "bytes": 7530962,
+      "sha256": "27bf5334346f833eb09fa4bb54e5c1a7450b072d15933e88b8a60cab9b32f0ce",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0081.png",
+      "bytes": 7644210,
+      "sha256": "15f4f64c0a465442eedb60dbc6271475911718dc61ea122f8716a90befa4f964",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0082.png",
+      "bytes": 7740550,
+      "sha256": "56e1577a8c22b807b7b555bdc33f17841965e7398486ef9e3191ee4a385beadb",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0083.png",
+      "bytes": 7744376,
+      "sha256": "e51b45ed34849c7eb86f0b4e62d64689da8be4ddacf67a31bbd8a20750c0ad81",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0084.png",
+      "bytes": 7732554,
+      "sha256": "b26d16f0fb6860070bd8d23e3d91874344d6f3e14da84682d75dea6d2635d741",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0085.png",
+      "bytes": 7719327,
+      "sha256": "3efe28d34c7c4e50372baaa8e8c6dab2e79ddd363fc2bb5b28afe1c25a46f8aa",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0086.png",
+      "bytes": 7662234,
+      "sha256": "7af15a43bda0894dc1b4fac1513cb6c457775db488a145c9e51e3f81d7ed03e0",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0087.png",
+      "bytes": 7607543,
+      "sha256": "d56ca87eecb05536ee208efbe2aab7f20a54a2c61a11fec703c07b6b64dbff75",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0088.png",
+      "bytes": 7522873,
+      "sha256": "385dce8723afb7415db6537d9ffaea21cb421434b344d354c65e0d1c81f3d52a",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0089.png",
+      "bytes": 7414246,
+      "sha256": "4b585f926af9b779e59f08bee03a895b43cd5b5482ae410c3cc11795122f9ff1",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0090.png",
+      "bytes": 7292517,
+      "sha256": "a3080aaeb423906471fd6525b9f9d3688af29d60f1a81d363957cb9549b82af1",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0091.png",
+      "bytes": 7217670,
+      "sha256": "246a652a07b25cd85663a6d71e80f4e4109ce34830e10d479a146105a2b4ef23",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0092.png",
+      "bytes": 7146862,
+      "sha256": "0d9234b3acd48a57f3eda44f1575cf39729f9aa31bbf116d8bbdd167d001a376",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0093.png",
+      "bytes": 7062545,
+      "sha256": "822e0a7475f618c3cf780006c60da8e3c441087840a550a5d07ca8e82e3d8986",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0094.png",
+      "bytes": 7300355,
+      "sha256": "b493c2d8cdc056bac2a6743a6c70f5e29c42cc906013df997dcd3c8225b7a083",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0095.png",
+      "bytes": 7591940,
+      "sha256": "6957d74d5926dfa8e529c55e3ec2ce65ec523c14abc96010d65e5918ce61bf0e",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0096.png",
+      "bytes": 7824487,
+      "sha256": "e856cdda4047ac2453879a3184b1418bf7e65279bcd606ea738ed7e60a627474",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0097.png",
+      "bytes": 7980432,
+      "sha256": "209f8f218d2b18475ea3099c204d9a249b3dd615d48296dc8afefe1ac1fd466e",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0098.png",
+      "bytes": 8138423,
+      "sha256": "3011e9b315d728fb61ec99b2ee863514815e68b67a7306260ee31cfa906a93ee",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0099.png",
+      "bytes": 8293081,
+      "sha256": "a9ae6659bd82ef6adddde758252327aef1eb5fafd3ca22164fabe4348b206b64",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0100.png",
+      "bytes": 8314130,
+      "sha256": "2cf3113469397ffe3769c62a911fdf3fb27a9e6211cc30fce7d0c2371477c351",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0101.png",
+      "bytes": 8304442,
+      "sha256": "661d949906235405041663eade208aa673364303b341c56108411396a09730b8",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0102.png",
+      "bytes": 8334346,
+      "sha256": "ef884b1cd93236090146e2a12cb9debca1efd52ff236f7ad66c55917085f8f5e",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0103.png",
+      "bytes": 8411307,
+      "sha256": "87cc4f53da5ca450f9b7d4ee6d6e747de1fbfc83b3ff09c686214797db37029d",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0104.png",
+      "bytes": 8471842,
+      "sha256": "8af2b9e1b1a36fdb2491b2f7b4d46597fa7bb251512e0e3eee78feac70019c37",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0105.png",
+      "bytes": 8582936,
+      "sha256": "c6ed230471500cb4f6ed3507d3c12d3ae577f02896f50507e9e05d5f26edf955",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0106.png",
+      "bytes": 8697772,
+      "sha256": "d360ce8b75321e639a7177de43ffcc8390c9e4628d4c3fd12edad04fd98f1fd7",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0107.png",
+      "bytes": 8703249,
+      "sha256": "0569079444ba3b0c62beec4cc3a95e9b3c8cc98867b8379b4e7c7240f98a8756",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0108.png",
+      "bytes": 8647625,
+      "sha256": "d12d59f04b37583bf5b52f1be57291bf3bc39e0c4f5d8c96c05973285c4a64df",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0109.png",
+      "bytes": 8588235,
+      "sha256": "b7cb7667a8e41cfa68a9cdf5a34829b90265ad58d18073fa7a7ea17642c795b6",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0110.png",
+      "bytes": 8563081,
+      "sha256": "222daed090ce03aee6b635a880270da17f13f1d5c59515ff9bb7703004e6cf25",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0111.png",
+      "bytes": 8589537,
+      "sha256": "b58aea0a56189ce486d3d5064a65d7ead5800d4dd3315c96e63cd4ffe05b32b3",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0112.png",
+      "bytes": 8592746,
+      "sha256": "b16d617722578ea136caaa7087077694a6b5a19b4b923296f55ff11ec0835549",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0113.png",
+      "bytes": 8597639,
+      "sha256": "cc73db71dc5f29ea562f5755f3bfe9ed0516b832c7d00d4303f1dc46659ed1b8",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0114.png",
+      "bytes": 8642213,
+      "sha256": "994ac54ff84d5b62d544060070052dc1f9f0be4b9900dc7150f363c84a75164d",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0115.png",
+      "bytes": 8651868,
+      "sha256": "a1bfd1bb283a78d4ab97f8aa432515215dbc780487a58e74e75b93da2a64205d",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0116.png",
+      "bytes": 8635303,
+      "sha256": "9511b0888721b07e8f22b61392b3d244c7899a2ba1f90b784e1318effc14a999",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0117.png",
+      "bytes": 8637918,
+      "sha256": "66e8be7f32880eacd974e66a873f14e319572ef5bb5025dee8c1ff31e64a14f8",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0118.png",
+      "bytes": 8634338,
+      "sha256": "040e7285d52435bec86c731aa7138b9761260b3bd9ec7e49e724988853e42eec",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0119.png",
+      "bytes": 8663701,
+      "sha256": "0107429551db6b81fe31da8a14d61b08b9129228be4dd06e7e6f897b82bb58d3",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0120.png",
+      "bytes": 8688177,
+      "sha256": "80f491a8f3b584934af7c5db09597ebdf598cd9a602003c305e4eae95cb34b82",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0121.png",
+      "bytes": 8693844,
+      "sha256": "24a2dd6cc2c9697d207c1cc69a97bd0f43e2473dd1232b0aff240ed4bc03ee66",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0122.png",
+      "bytes": 8704177,
+      "sha256": "6d77211d888af6def5cf2865cc174016c0c09965dc5c8db360d89bc28c0c546b",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0123.png",
+      "bytes": 8703447,
+      "sha256": "fbeed885cbe6bc7ab3d8b12298fe28edc5215d6749ddcda9543a8046116adb11",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0124.png",
+      "bytes": 8677838,
+      "sha256": "16c765a302f702547a9f7701261ab567f1f8e35d16ab6ae8d61732dea1f49cd1",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0125.png",
+      "bytes": 8664120,
+      "sha256": "cd074aa228eddabb4dc95c7c547ee8608768b649e9390423ef359238fc3de619",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0126.png",
+      "bytes": 8663935,
+      "sha256": "826e106764c373815b1ebd67d04a57d2c7c3460f38aded6d8f99a0b7591af2c8",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0127.png",
+      "bytes": 8663472,
+      "sha256": "57695dba0389b690809c230bf07a6ec39bca05c91aef61c7f20dc44ff7618c1b",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0128.png",
+      "bytes": 8660143,
+      "sha256": "8a9360fa1a57c6cd5db748ec9d6588a0317b3598f262e353434afbb47e433412",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0129.png",
+      "bytes": 8682097,
+      "sha256": "4004e43643af73f83bbdb2f5aeabdf26e26269160d3aa82510e5fd9e14ca2420",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0130.png",
+      "bytes": 8699475,
+      "sha256": "0130e1f1f7662275edfb6659455ec1220195d4242bfc0730a7787dc59ceca523",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0131.png",
+      "bytes": 8730077,
+      "sha256": "f2cbdf80539b6715aff4e39605dc7a436e5f0cbf59eb008af80bcac2cfcb0a82",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0132.png",
+      "bytes": 8790032,
+      "sha256": "0fe09f62f951d91e7636337a041b6097757ae515016e645414fe8965edebdcb3",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0133.png",
+      "bytes": 8834884,
+      "sha256": "7dd6adf27df3dd5c02cb204deebbcc763d82ba2092a0d72efba0844f02ff5c8b",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0134.png",
+      "bytes": 8878679,
+      "sha256": "7ace03b85f4938a0965c6dde1d1367e437ced5c37c7b0d7ae6354b9f0dcf4e55",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0135.png",
+      "bytes": 8910282,
+      "sha256": "e3d74d0e6a6727af6eaf2770ccb3b5bce96fcb9baa6babdb872cfee5fb51cce2",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0136.png",
+      "bytes": 8916146,
+      "sha256": "4526e549281763c6ba863f56fd838af1a4ef8832cfed7fb29b822fb315ca1ab7",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0137.png",
+      "bytes": 8963447,
+      "sha256": "27dc159fef81ec9cef7ffe3c93b30fb5ec76bf39dce4ca966df8e312a8b4407e",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0138.png",
+      "bytes": 8953555,
+      "sha256": "fc7cf2d3cda6f33ca0016da81a11041a9b6e33c0641aacf2d752921fcf1d2181",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0139.png",
+      "bytes": 9033603,
+      "sha256": "a2221df2ed7c7218f119e92f399d6c4529e451b5ec5c011f733911f931763e66",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0140.png",
+      "bytes": 9077544,
+      "sha256": "e9860abb101aad0ee88b7bc93bb4bda0700b55367e54f19bee84506eed8763c0",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0141.png",
+      "bytes": 9054614,
+      "sha256": "8e7f682d712e62a83a6fe558b9d7b9162bcebfa3a4bdd2fb5149d8d187409cf2",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0142.png",
+      "bytes": 9085867,
+      "sha256": "ed3b85d992cd08c8ee3134a4fd644ff04782ab255a124c7ad2ab6ac201d22f33",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0143.png",
+      "bytes": 8989929,
+      "sha256": "03c6088c2070ac4c253d00b8cecbddb602c4baae74851b1317269a7c18a7e341",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0144.png",
+      "bytes": 8857389,
+      "sha256": "87b1a4cc183830e621b91bd37e6b405a9c66dd80226ad6afd0dd11b1b6f4daca",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0145.png",
+      "bytes": 8807221,
+      "sha256": "55997b5aa58c7de750aa25f2418135b5760347c8b0eb86bc39d61b22b0e4b841",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0146.png",
+      "bytes": 8808735,
+      "sha256": "ec5193feab9cf91aae244c29794f9f3244439514f0081d3f332d0622f7c8e6f7",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0147.png",
+      "bytes": 8777490,
+      "sha256": "3e3e1a8accbdd1decf4a1ba81a28729bb992065a572254ee1d0203f1ab435f61",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0148.png",
+      "bytes": 8671936,
+      "sha256": "ffc84270762d9eeae4f65c8e110972143f53cde3ee84f902546ee44f6cc72772",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0149.png",
+      "bytes": 8491324,
+      "sha256": "cecfe17a308bea34092c7b62dc905aaf7e7db8f43ced9b02517a649c1923583d",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0150.png",
+      "bytes": 8432758,
+      "sha256": "9fe84854282a5b169c0c1eaed494a4aa6e3822ede3a784ba70383156ecdcd2f3",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0151.png",
+      "bytes": 8404888,
+      "sha256": "db2b3f4f0df362ec55fa98469befed297ad64521ff2bbd33a030123d0515309d",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0152.png",
+      "bytes": 8284147,
+      "sha256": "a00945862399191a4a1d34e193d40558297d8d3c189ba7612645435f65c280d2",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0153.png",
+      "bytes": 8174223,
+      "sha256": "7deb242ec26eb992679a9d1db720a22d5070c3044bfbfec270dc286a3eb1afaf",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0154.png",
+      "bytes": 8047681,
+      "sha256": "c4bc2047002bae717e4b4ac56fb3ce884a8b7e2307ed5265d73658d20d5d1a58",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0155.png",
+      "bytes": 8098299,
+      "sha256": "4c3193f9ad5e1b7cd3bceba10c0c6e1b0fab2d52dd2beefd90dbf6cc6e8fe8f4",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0156.png",
+      "bytes": 8075618,
+      "sha256": "7c22742995233215392db3a4ad608c6929b46c479c99bc65ffcfdda5ee6603e7",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0157.png",
+      "bytes": 8054326,
+      "sha256": "ec89d8efa48d61cb42d588b0c50e88f245b43a89d8854f2e8d8834ba74c5428f",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0158.png",
+      "bytes": 8071449,
+      "sha256": "0b5d5bc56fcfc4aca5dfb73326cb99bc84fed874b6d64841002159ac38cfdbbf",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0159.png",
+      "bytes": 8058344,
+      "sha256": "397b6b6fe8edbcb09715410e2e7f5930d4f64ac4f9ab85b847cc60ce233ca1d1",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0160.png",
+      "bytes": 8138587,
+      "sha256": "8c4bba4a63f78a38608d4a012b063b087f32af307e06120fdac81528538b76d9",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0161.png",
+      "bytes": 8265923,
+      "sha256": "551b3700de9052571847b976fb58ef04127c872181012fa42911fa07d0ea1e6a",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0162.png",
+      "bytes": 8114091,
+      "sha256": "dd6eb617de34eba735d379b9a5351176610600881b8d0ebb18f1d43e7859d55a",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0163.png",
+      "bytes": 7956385,
+      "sha256": "9296b41ead14427d79ee206993a09204513d2f603c8ccf50dac479aeda34c88f",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0164.png",
+      "bytes": 7855318,
+      "sha256": "741ce84cab4155f929b7522161f9e23f16a7d7b42082788cb6012c92e8513be9",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0165.png",
+      "bytes": 8027103,
+      "sha256": "35124aca8ecde6117adba59d1c5ba046ee51e215046cebf9de11f22b0f29fc64",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0166.png",
+      "bytes": 8047586,
+      "sha256": "8dbae00add924f8a04f92dbd546b69fa05ef1b1a1abb06e7b87c250382b867ff",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0167.png",
+      "bytes": 7893741,
+      "sha256": "6383df89a22822acb2b58ae4925985b1cd7bd3fe7961f6fe7209835677788871",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0168.png",
+      "bytes": 7706715,
+      "sha256": "a2f39a8b48db60f054e3383860e18de356bb2b0e5bf15588b3e7c72bf91418e4",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0169.png",
+      "bytes": 7796608,
+      "sha256": "b843fc0f832fadff6b2d7abb525f05d8752d89c30c0ef8253dfb7a3c3028786b",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0170.png",
+      "bytes": 7800899,
+      "sha256": "d2cfc9061ce0419bcb2d3138bc87bdcb5476615062f505cba1aad594d678d7f9",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0171.png",
+      "bytes": 7669605,
+      "sha256": "aec3867dd8ee9cc7f6c9abf5298b0bb03de9a6d1768fc97b39468f463984d31a",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0172.png",
+      "bytes": 7726118,
+      "sha256": "e43c360c773d8f0bb3de2a55880c68156b5ff7b9f0f44d99ff839938afcf1052",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0173.png",
+      "bytes": 7834240,
+      "sha256": "cac794e679b0bb997a1fcc9545d1c3f487908410ca615bba18c0770d6f52a5d1",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0174.png",
+      "bytes": 7981613,
+      "sha256": "1e982acf916cf35aeffd01652b368b961dfa6670c8773c6415c6c72b34e24627",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0175.png",
+      "bytes": 8169886,
+      "sha256": "cfe006ac90d31ed9311f6116119d28a55534ebafb640e0f5156338112af2017e",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0176.png",
+      "bytes": 8326359,
+      "sha256": "61b1fb302af476ff3e37408d395efaa1f95278d4161115310a56e5e104b0b41d",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0177.png",
+      "bytes": 8438638,
+      "sha256": "dac52796def1e65f682cd8d418609fa2ec68a0d2661f62c7d95eb9897cb2b0d8",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0178.png",
+      "bytes": 8552266,
+      "sha256": "560844b4e043ea2d751543c154364443ea3aaedb068da620efef763b6e547992",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0179.png",
+      "bytes": 8662661,
+      "sha256": "e2a6ded6adb7aac4e4bd231581f7c5fdfbe09580547640a20d86bdc20ac88478",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0180.png",
+      "bytes": 8730668,
+      "sha256": "11f89236e37f632a997a5abd695a0e53bb1596ac8e10eb8bd27ad714584d72b0",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0181.png",
+      "bytes": 8794445,
+      "sha256": "7636774100c6e818d3efc9e1ab9222bb3c06c413c635e37786794ba19467ffc6",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0182.png",
+      "bytes": 8824900,
+      "sha256": "22711fba58f6d94b4a7e72ca7f7fdb927be1d547ed289aa70c34c0be64cfc410",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0183.png",
+      "bytes": 8869253,
+      "sha256": "919731cf54fdc9f65bb2b03de32ec474a4727febe9834b9d1df23cb9407effdf",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0184.png",
+      "bytes": 8878055,
+      "sha256": "a10dcc89ad597256d01c08ddd32a62ea143fc9bac1e3e78a9d90f9896c48b4ea",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0185.png",
+      "bytes": 8901846,
+      "sha256": "b8025b529cdce0517ad74c0355587ff4be36a6eeb5de074a64e8b6caacdfdefb",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0186.png",
+      "bytes": 8924585,
+      "sha256": "ff39d5d632a74b2d8fdab9d24edf75b3656f5cb5815b8561701cf54744d9d16e",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0187.png",
+      "bytes": 8940136,
+      "sha256": "e39485b5d7eaf92a050f2b3ce9b075ab1eeceb716388b1eb72433918efb50551",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0188.png",
+      "bytes": 8956714,
+      "sha256": "9228dd9ff25df06b5bb446d2d0e3e502ecac1d60de1909f007e903f8dd9ffc8e",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0189.png",
+      "bytes": 8957601,
+      "sha256": "fcdfe82874741070a6f5b016f6d5fa3fa11bff391dbd3fbdf68c3305b32acaf2",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0190.png",
+      "bytes": 8955323,
+      "sha256": "96e30a826799a57cece0e1224a17a9e4eae6f1207286f9fd92ac947cc1ffde36",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0191.png",
+      "bytes": 8924498,
+      "sha256": "a4adc851758df06020deda4b9d26e49ad14dfdc572707793dba163338732f0d1",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0192.png",
+      "bytes": 8902866,
+      "sha256": "5d3ed8aa46a059ea83bf12fc2568c050804ebf8281f134cbe87c6461176a7e5c",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0193.png",
+      "bytes": 8874759,
+      "sha256": "9cc9bc34aa8483d983f3842da630fc019b24eb804b9ab939ecf806f9a9278558",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0194.png",
+      "bytes": 8841235,
+      "sha256": "2434fe5bf07e148cdd61e883d31fefa044fd1136b6b5354bed570eff5b67baaf",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0195.png",
+      "bytes": 8797719,
+      "sha256": "96befbd870e830818a6a0222f28c1ca9211d0184d1488d676aa5368b4b65093f",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0196.png",
+      "bytes": 8737055,
+      "sha256": "e23004ed004f4289c1e174750c8a018d0000bcc9629da5b878703e2e45c2772a",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0197.png",
+      "bytes": 8661600,
+      "sha256": "3d5074365021cd655f956f782ddaf1a8a1540aa78fb950e9370c3025d760f4b3",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0198.png",
+      "bytes": 8597776,
+      "sha256": "88388ce93cf6dc48e6e786995d8848ab38ee8370e5b08266c4f256806107bd84",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0199.png",
+      "bytes": 8540020,
+      "sha256": "4728887c528463e2f6ba9a9dc197f4278b8b368f7104ec751941041544689875",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0200.png",
+      "bytes": 8479923,
+      "sha256": "84e6d2486ecc3f5697f9b03b4306884349d193591e79fd873286fdd33d5999b5",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0201.png",
+      "bytes": 8423600,
+      "sha256": "0a3cb36beee74b45bf7838226880ae9412f8a7fa40504ad193288a1d2ef34a64",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0202.png",
+      "bytes": 8378479,
+      "sha256": "a2d5bb48bdde6d77617db0565cfee1d441a49e59bbc5f9bcab90e7117a59d376",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0203.png",
+      "bytes": 8367686,
+      "sha256": "286b89b75f8e9cd1d6cce5b51a6cc0af01b594275dc769ccdfa2b24bd89b4598",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0204.png",
+      "bytes": 8379671,
+      "sha256": "e0f6a9fb95a8153ae7e83d72ab13ab6d654f174081f904f0e387445bf48efed0",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0205.png",
+      "bytes": 8378471,
+      "sha256": "797e34ab5a2bbb621be3b48a339532a205d9e1a5ec6531fa16427e63d8d0d2dd",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0206.png",
+      "bytes": 8349015,
+      "sha256": "1097c98dd4df3c39b6f8bf9d25af15cd81f2097b65ee7c15cd368656f2503c95",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0207.png",
+      "bytes": 8313046,
+      "sha256": "92928a105404ea5f5435f55e49e21910b73f9942186420e3f73f3080f5dff264",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0208.png",
+      "bytes": 8288009,
+      "sha256": "9e34f04705a7c86c2b1c8d0922d4c723616bc4a61669e2f531f0dd9d23eb0e59",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0209.png",
+      "bytes": 8267622,
+      "sha256": "916f7c75182382791923635e2c2d1c110513a4138e411f0a6ad1bb859faae640",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0210.png",
+      "bytes": 8238911,
+      "sha256": "94bc533d47348dd067d619e2792dc90493edb29ad297323b31901c0b9ff6c212",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0211.png",
+      "bytes": 8221912,
+      "sha256": "6cdd69d59e0f2adcd15a49828ef10f4e0d4dc48aa19b3a87772a82264f443dfc",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0212.png",
+      "bytes": 8192022,
+      "sha256": "4cc7187e0c35d9d426fc2a64e8631a1b8a0f82a058e18c6d9fc2a022a2cf7641",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0213.png",
+      "bytes": 8147973,
+      "sha256": "8f7e86499e48827584249c8b277ed862232066c93af890b3372b91623f6acf0f",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0214.png",
+      "bytes": 8112500,
+      "sha256": "e9c0b6d471b8ed30efde515826fdbd9e5db23669358e1194261951eb6a86291a",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0215.png",
+      "bytes": 8090617,
+      "sha256": "eb8c98f600a7a3c303dd6f9b2d3014cd6e902c57e6976fc9d0fe296f101baf52",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0216.png",
+      "bytes": 8076387,
+      "sha256": "1c8c6fd4778d14b0c2fa72831fd6350de3dc3386d63df9052e50d9f809eb933c",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0217.png",
+      "bytes": 8074189,
+      "sha256": "23bb288352d1ff0c42cffdb2fc586f53bb5d0f7a55d39514ceb11f00a11b0ae6",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0218.png",
+      "bytes": 8059496,
+      "sha256": "e5e30416b8e23d5cdd8335bb1311e6e1010662aa9dfca0a94331bb948c513ff1",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0219.png",
+      "bytes": 8054109,
+      "sha256": "1efabcf6163e924b14d046e6e95c33d49b9b24c8d0d6ada40bfd887caf6abc96",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0220.png",
+      "bytes": 8048139,
+      "sha256": "10face3173af5888d333eace34a2d42bc3b9870112e8a5a7769c378f1bc92a37",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0221.png",
+      "bytes": 8022624,
+      "sha256": "6ede25b2a35fbd2b4ccf7dde68a0dcb08fed9f569d67eb96e1f7992ca971e8d7",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0222.png",
+      "bytes": 7991197,
+      "sha256": "f8b2a19590d21b11e024dc7c97842212101f08be9ada60473f8bf5f8a4666ec3",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0223.png",
+      "bytes": 7956963,
+      "sha256": "a07aa31a358a4161154c36c61651b9acc93e897ee8969af666d0f4778c8d6e20",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0224.png",
+      "bytes": 7921372,
+      "sha256": "1a9b913e7473386da7c31d7b1d2b75cc3066f607f35d85517bc32c4b556530c6",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0225.png",
+      "bytes": 7882647,
+      "sha256": "ab002b73275437249541802a20de6369bab6e9e016e3d1f402ac80fcd9bb0080",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0226.png",
+      "bytes": 7833954,
+      "sha256": "52ce65549903797251f98d626353668a27db1738ea4ab307ba0f6e30bc29e3c0",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0227.png",
+      "bytes": 7803352,
+      "sha256": "85598bf0f4844a945d9fbe8be59316d3ed88544d0f0ced5697bac7f502dd7433",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0228.png",
+      "bytes": 7782343,
+      "sha256": "a9bf0bcd3b0258864a8a749b992dd67725d294676db2d919deb11ecd2a881889",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0229.png",
+      "bytes": 7762397,
+      "sha256": "cb74a53daedfbc8e2f559ffc01802c5b23f5e04a56bec2339270ea7fc0d39cd3",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0230.png",
+      "bytes": 7741516,
+      "sha256": "4dce88d448ea8d30315c5054d0c859774266b181e7cc231118a887351d4af0bb",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0231.png",
+      "bytes": 7736011,
+      "sha256": "71878b7a89ea7fa419b2cfdaef3c4f012e326fd4583c38ae27675e22568414df",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0232.png",
+      "bytes": 7721322,
+      "sha256": "050bedf88d401134d09c0214529aa597db4dd26a7c31668f47c1e5ff40d71a9d",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0233.png",
+      "bytes": 7711469,
+      "sha256": "b8361bf3ea685907452ed78be600b67afd7c663582cb8f728b95ac62643ae141",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0234.png",
+      "bytes": 7709087,
+      "sha256": "32cea5fb9cb1b79f1c7c4d9c3ceca22bf6f5bebb74d1d115cdb2ad63999f1e34",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0235.png",
+      "bytes": 7705915,
+      "sha256": "f0aa28ea976f4432924cc118d6baf418a1a0635fd9d7d74e5fec0987a6b95780",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0236.png",
+      "bytes": 7701509,
+      "sha256": "e411bfc2a875e5b9f05b81a9cb46b952b32743de585d1d2e1441c9224dfb389d",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0237.png",
+      "bytes": 7696304,
+      "sha256": "907f63270966f2e4e3b6435482aeaf148c3b185be2590cc3b124c013b1e53e95",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0238.png",
+      "bytes": 7690611,
+      "sha256": "8514590303cfac560b8225b4d549fa366504283430d25cb2e1eae262f4195e79",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0239.png",
+      "bytes": 7686027,
+      "sha256": "850b6c700a575abede37a44794b28b91c18818fe077bf359932f0ec4fc88f471",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "04_render/SH010/0240.png",
+      "bytes": 7691373,
+      "sha256": "4f07b3a4fe3b8299b886f06a1723927efc76beadc8675014cd920c806ba29be5",
+      "role": "16 位渲染帧"
+    },
+    {
+      "path": "05_edit/Edit.blend",
+      "bytes": 367350,
+      "sha256": "91f0d8df02c2e1ee312df571e9c78df4ca2fcc251bafbf4d84db694dd76f748f",
+      "role": "剪辑工程"
+    },
+    {
+      "path": "06_audio/01_Surface.wav",
+      "bytes": 2880044,
+      "sha256": "b9dbcf8a4d0faf4195bdaef9aa07ee508c76cef7326cfd3d7639f0517dcc6102",
+      "role": "声音"
+    },
+    {
+      "path": "06_audio/02_Magnetic.wav",
+      "bytes": 2880044,
+      "sha256": "01c198b2b73806cce3278b33633cc46ba5798382828d48a47b470e67751e2af4",
+      "role": "声音"
+    },
+    {
+      "path": "06_audio/03_Drive.wav",
+      "bytes": 2880044,
+      "sha256": "a5d485fc2e7839aef7d642c2132501410ab7ba908350e767ece7ac34b2e0c7dc",
+      "role": "声音"
+    },
+    {
+      "path": "06_audio/04_Air.wav",
+      "bytes": 2880044,
+      "sha256": "878e33ac226a596a59954f77bf67a058c99e2e4040322b846d5b1e2d87dbcd6e",
+      "role": "声音"
+    },
+    {
+      "path": "06_audio/05_Water.wav",
+      "bytes": 2880044,
+      "sha256": "44215e90d322d8544cb347ffb33f44d35208369c79b312c6f2d451597d6268c9",
+      "role": "声音"
+    },
+    {
+      "path": "06_audio/06_Glide.wav",
+      "bytes": 2880044,
+      "sha256": "a424d5089e92775ff060dc7d48fe82acd0437510dc266880965bc85481bca8ab",
+      "role": "声音"
+    },
+    {
+      "path": "06_audio/07_Score.wav",
+      "bytes": 2880044,
+      "sha256": "c5cdaae0522e7391160900bb0310649aa363a8aacdd265f834ffcabf30f612ff",
+      "role": "声音"
+    },
+    {
+      "path": "06_audio/Mix.wav",
+      "bytes": 2880044,
+      "sha256": "5b5125b1fa6ea630d8894675f13cc1358c0615f49ce17752e054154f60a5bc0d",
+      "role": "声音"
+    },
+    {
+      "path": "06_audio/声音说明.md",
+      "bytes": 1213,
+      "sha256": "ae3cf83192b5b0c34c8be4c94d56d7ac20cc7dd6f65ccc1c095b3c26b846d40c",
+      "role": "声音"
+    },
+    {
+      "path": "07_output/Windform.mp4",
+      "bytes": 29291201,
+      "sha256": "40d64725c1194276a449f55bc02d5e7242b69181d8c058a2c0b1fad29ebd48ee",
+      "role": "成片"
+    },
+    {
+      "path": "08_preview/SH010_preview.mp4",
+      "bytes": 8938329,
+      "sha256": "1177bd5c2aa819522d63749863eca4973e49d77dad4217fc6e9ea1fba77981c4",
+      "role": "预览与核验"
+    },
+    {
+      "path": "08_preview/action.png",
+      "bytes": 2963729,
+      "sha256": "91e405a209dfa17fb5b84e7725982ba987827c7e4a68b9579c042634e72a2202",
+      "role": "预览与核验"
+    },
+    {
+      "path": "08_preview/checks.txt",
+      "bytes": 2474,
+      "sha256": "2a6301bad58d81f4ae6ead9c8a5be834dbf03c424329ec70ee5a06986ff26f57",
+      "role": "预览与核验"
+    },
+    {
+      "path": "08_preview/contact.png",
+      "bytes": 2334827,
+      "sha256": "1984c04d6e906b41347bdf8444bc8dc7f979e33ff9f38ee914ba2b2638388add",
+      "role": "预览与核验"
+    },
+    {
+      "path": "08_preview/motion.csv",
+      "bytes": 22869,
+      "sha256": "f9fcc8f4c10fc1c41f4033b838d9ee06c6fd3e21362c4158414def76ff2d4ec3",
+      "role": "预览与核验"
+    },
+    {
+      "path": "08_preview/motion.svg",
+      "bytes": 24674,
+      "sha256": "d672fd855d128cf3f3b58c9e664da751d579dcf58f8f9a5b37e2f1f4560f319e",
+      "role": "预览与核验"
+    },
+    {
+      "path": "08_preview/rerender.png",
+      "bytes": 1866237,
+      "sha256": "d19ff2443989d25d824914fd7a77fdb8767cf978373b8354f644208b4f6f990c",
+      "role": "预览与核验"
+    },
+    {
+      "path": "08_preview/ribbon.svg",
+      "bytes": 38142,
+      "sha256": "55ea2443378b810cb51fd1653eaeecbfb60de4974ffb6af4fc73d2d7a68a6384",
+      "role": "预览与核验"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3908,
+      "sha256": "75e34de02a1db31a67efaf4353b260c8d0c7c8c04e214786e00e2979be8b75c5",
+      "role": "项目说明与分镜"
+    },
+    {
+      "path": "shotlist.csv",
+      "bytes": 464,
+      "sha256": "39a1b683ab401171b4ba7b1747ec82e206580fd0c74d02f27d5d1c8290325696",
+      "role": "项目说明与分镜"
+    }
+  ]
+}
